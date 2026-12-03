@@ -1,8 +1,8 @@
-# 05 — Leave Cursor
+# 06 — Leave Cursor
 
 **Goal:** everything worth keeping from Cursor is saved or moved into Claude, then Cursor is uninstalled cleanly.
 
-**When:** after 04, once the system repo exists to hold what's saved.
+**When:** after 05, once the system repo exists to hold what's saved.
 
 ## Prompt
 

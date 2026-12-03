@@ -18,16 +18,19 @@ says what you should have when it's done. If something goes wrong, tell Claude w
 |---|---|---|
 | 01 | [Permissions and Remote Control](01-permissions-and-remote-control.md) | Claude stops asking before every command; you can drive it from your phone |
 | 02 | [Development tools](02-dev-tools.md) | Node, Git, GitHub CLI, Python, Playwright, Claude in Chrome, Figma |
-| 03 | [Your system repo](03-system-repo.md) | One private repo that holds your Claude config, setup and research, committed automatically |
-| 04 | [How I like to work](04-working-preferences.md) | "doc" vs "artifact", keep research, links to files at the end of every answer |
-| 05 | [Leave Cursor](05-migrate-from-cursor.md) | Save what's worth keeping from Cursor, then uninstall it |
-| 06 | [Health check](06-health-check.md) | Memory hogs, leaks, startup clutter, disk; fixes only with your OK |
-| 07 | [Design plugin and Figma loop](07-figma-loop.md) | Critique, accessibility, handoff; Figma frame → built page → compare |
-| 08 | [Claude Code for Cursor users](08-claude-code-tour.md) | A hands-on 20-minute tour in a throwaway repo |
+| 03 | [Git on autopilot](03-git-autopilot.md) | Standing rules: Claude branches, commits, opens PRs and merges your own repos; you learn by watching |
+| 04 | [Your system repo](04-system-repo.md) | One private repo that holds your Claude config, setup, projects list and research, committed automatically |
+| 05 | [How I like to work](05-working-preferences.md) | "doc" vs "artifact", keep research, links to files at the end of every answer |
+| 06 | [Leave Cursor](06-migrate-from-cursor.md) | Save what's worth keeping from Cursor, then uninstall it |
+| 07 | [Health check](07-health-check.md) | Memory hogs, leaks, startup clutter, disk; fixes only with your OK |
+| 08 | [Design plugin and Figma loop](08-figma-loop.md) | Critique, accessibility, handoff; Figma frame → built page → compare |
+| 09 | [Get-repo skill](09-get-repo-skill.md) | "Get me that repo" / "find a library that does X": found, vetted, running, recorded |
+| 10 | [Claude Code for Cursor users](10-claude-code-tour.md) | A hands-on 20-minute tour in a throwaway repo |
 
 ## How to talk to it
 
 - Say what you want, not how. "Make the hero feel calmer" works; Claude will ask if it needs more.
 - Paste screenshots straight into the message box. Drag in files and Figma links.
 - If it's about to do something you don't like, press **Esc** and say so. Every change can be rewound.
-- Prompts 01-06 are one-offs. 07 and 08 are the start of habits.
+- You never need to type a Git command. Say "what's open?" to see where your work stands.
+- Prompts 01-07 set things up once. 08-10 are the start of habits.

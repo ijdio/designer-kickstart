@@ -1,9 +1,9 @@
-# 03 — Your system repo
+# 04 — Your system repo
 
 **Goal:** one private GitHub repo for "my computer and my tooling". Changes to your setup and Claude config are made
 there, research you do for your work is kept there, and Claude commits, pushes and merges on its own.
 
-**When:** after 02 (needs Git and `gh`).
+**When:** after 03 (Git rules in place, so this repo is built by them from the first commit).
 
 ## Prompt
 
@@ -15,23 +15,24 @@ Layout (adjust if you have a better idea, but keep it simple and explain it in t
 - README.md: what this repo is, the layout, how to set up a new computer from it.
 - claude/: my global Claude instructions (CLAUDE.md), settings.json, and later my skills. Link these into ~/.claude
   so editing the repo is editing my live config (symlinks on Mac; on Windows use whatever works without admin rights
-  and explain it). Move the settings.json we made earlier in here.
-- setup/: everything installed in the last session as a script I could re-run on a new machine (Brewfile on Mac,
+  and explain it). Move the settings.json and CLAUDE.md we made earlier in here.
+- setup/: everything installed earlier (the dev tools) as a script I could re-run on a new machine (Brewfile on Mac,
   winget/mise files on Windows), plus an "update everything" script.
+- projects.md: the repos I work on, one line each: name, link, where it is on this computer, how to run it.
+  Start it with any repos already in my Dev folder.
 - research/: research I do for my work, one folder per topic, Markdown, with a short summary at the top.
 - docs/: static HTML pages ("docs") you make for me that are worth keeping.
 - health/: dated health-check reports (we'll use it later).
 - log.md: one line per change to my system, newest first: date, what, why.
 
-Rules, written into this repo's CLAUDE.md and into my global CLAUDE.md so every future session follows them:
+Git for this repo follows the Git rules already in my global CLAUDE.md (it's my repo, so you merge your own PRs).
+Add these rules to my global CLAUDE.md so every future session follows them:
 - Any change to my computer's setup or Claude config is made in this repo, then applied, then logged in log.md.
-- Work on a short-lived branch, never directly on main. When the change is done and checked: commit, push, open a
-  PR, and merge it yourself (squash), then delete the branch and update my local main. I don't need to review these.
-- Commit messages in plain English. No AI attribution in commits or PRs.
-- Never commit secrets. Add a .gitignore that keeps .env files, keys and credentials out. If something needs a
-  secret, tell me where to put it (a password manager or a local .env), not the repo.
+- No AI attribution in commits or PRs.
+- If something needs a secret, tell me where to put it (a password manager or a local .env), never the repo. Add a
+  .gitignore here that keeps .env files, keys and credentials out.
 
-Do the first change through this flow yourself (adding the README and layout) so I can see a PR open and merge.
+Do the first change through those rules yourself (adding the README and layout) so I can see a PR open and merge.
 Finish by showing me the repo URL, the merged PR link, and where my live Claude config now points.
 ```
 

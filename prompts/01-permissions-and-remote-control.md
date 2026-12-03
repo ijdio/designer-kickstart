@@ -45,6 +45,6 @@ and how to undo any of this.
 
 ## Notes for refining
 
-- Prompt 03 moves this file into your system repo so changes to it are tracked.
+- Prompt 04 moves this file into your system repo so changes to it are tracked.
 - The deny list is the only brake. If you'd rather Claude still asks before `git push` or deleting files outside
   projects, say so here.

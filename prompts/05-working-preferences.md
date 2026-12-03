@@ -1,9 +1,9 @@
-# 04 — How I like to work
+# 05 — How I like to work
 
 **Goal:** a few standing instructions every session follows, written once into your global `CLAUDE.md` (which now
 lives in your system repo).
 
-**When:** after 03.
+**When:** after 04.
 
 ## Prompt
 

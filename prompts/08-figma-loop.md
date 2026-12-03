@@ -1,4 +1,4 @@
-# 07 — Design plugin and the Figma loop
+# 08 — Design plugin and the Figma loop
 
 **Goal:** Claude's design skills installed (critique, accessibility review, handoff specs, UX copy, research
 synthesis), and one full loop run: a Figma frame built as a real page, screenshotted, compared with the design, fixed.

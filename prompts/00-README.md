@@ -23,14 +23,11 @@ says what you should have when it's done. If something goes wrong, tell Claude w
 | 05 | [Leave Cursor](05-migrate-from-cursor.md) | Save what's worth keeping from Cursor, then uninstall it |
 | 06 | [Health check](06-health-check.md) | Memory hogs, leaks, startup clutter, disk; fixes only with your OK |
 | 07 | [Design plugin and Figma loop](07-figma-loop.md) | Critique, accessibility, handoff; Figma frame → built page → compare |
-| 08 | [Prototype playground](08-prototype-playground.md) | A sandbox with live preview inside the Claude app |
-| 09 | [Design tokens and style guide](09-design-tokens.md) | Figma variables → tokens → a living style guide doc |
-| 10 | [Your own skills](10-personal-skills.md) | Turn things you repeat into one-word commands |
-| 11 | [Claude Code for Cursor users](11-claude-code-tour.md) | A hands-on 20-minute tour, in your own repo |
+| 08 | [Claude Code for Cursor users](08-claude-code-tour.md) | A hands-on 20-minute tour in a throwaway repo |
 
 ## How to talk to it
 
 - Say what you want, not how. "Make the hero feel calmer" works; Claude will ask if it needs more.
 - Paste screenshots straight into the message box. Drag in files and Figma links.
 - If it's about to do something you don't like, press **Esc** and say so. Every change can be rewound.
-- Prompts 01-06 are one-offs. 07-11 are the start of habits.
+- Prompts 01-06 are one-offs. 07 and 08 are the start of habits.

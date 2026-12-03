@@ -1,22 +1,22 @@
-# 11 — Claude Code for Cursor users
+# 08 — Claude Code for Cursor users
 
-**Goal:** a hands-on tour of the things that work differently from Cursor, done in your own playground so it sticks.
+**Goal:** a hands-on tour of the things that work differently from Cursor, done in a throwaway repo so it sticks.
 About 20 minutes.
 
-**When:** any time; good right after 08, or earlier if things feel unfamiliar.
+**When:** any time; good right after 07, or earlier if things feel unfamiliar.
 
 ## Prompt
 
 ```text
-I'm coming from Cursor. Give me a hands-on tour of Claude Code in the Claude desktop app, using my playground repo
-as the sandbox. Read the current docs first so everything you show me exists in my version. One thing at a time:
+I'm coming from Cursor. Give me a hands-on tour of Claude Code in the Claude desktop app. Use a throwaway Git repo
+in my Dev folder as the sandbox (create it now with a small HTML page in it; delete it at the end). Read the current docs first so everything you show me exists in my version. One thing at a time:
 explain it in two sentences, have me try it, wait for me, then move on. Compare to Cursor where it helps.
 
 Cover:
 1. The basic loop: ask, watch it work, interrupt with Esc, and rewind (undo a change and the conversation with it).
 2. Plan mode: ask for a plan before a bigger change, edit the plan, then let it go.
 3. Giving context: pasting screenshots, dragging files in, @-mentioning files, pasting a Figma link.
-4. The preview and the in-app browser: seeing my prototype live, and asking Claude to click through it.
+4. The preview and the in-app browser: seeing the page live, and asking Claude to click through it.
 5. The diff view: reviewing what changed before it's committed.
 6. Sessions: several at once on different things, each in its own worktree, and picking them up from my phone.
 7. CLAUDE.md and skills: where my preferences live and how to change them by just asking.

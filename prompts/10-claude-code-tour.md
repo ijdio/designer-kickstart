@@ -1,9 +1,9 @@
-# 08 — Claude Code for Cursor users
+# 10 — Claude Code for Cursor users
 
 **Goal:** a hands-on tour of the things that work differently from Cursor, done in a throwaway repo so it sticks.
 About 20 minutes.
 
-**When:** any time; good right after 07, or earlier if things feel unfamiliar.
+**When:** any time; good right after 08, or earlier if things feel unfamiliar.
 
 ## Prompt
 
@@ -17,7 +17,7 @@ Cover:
 2. Plan mode: ask for a plan before a bigger change, edit the plan, then let it go.
 3. Giving context: pasting screenshots, dragging files in, @-mentioning files, pasting a Figma link.
 4. The preview and the in-app browser: seeing the page live, and asking Claude to click through it.
-5. The diff view: reviewing what changed before it's committed.
+5. The diff view and my Git rules: review a change, then watch it go onto a branch, into a PR and get merged.
 6. Sessions: several at once on different things, each in its own worktree, and picking them up from my phone.
 7. CLAUDE.md and skills: where my preferences live and how to change them by just asking.
 8. Models and effort: when a faster model is fine and when to ask for more thinking.

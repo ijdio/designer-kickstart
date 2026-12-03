@@ -3,7 +3,7 @@
 **Goal:** the basic toolchain installed the same way, kept up to date with one command, and checked: Node, Git,
 GitHub CLI, Python, Playwright, Chrome with Claude in Chrome, and Figma connected to Claude.
 
-**When:** after 01. Prompt 03 needs Git and the GitHub CLI.
+**When:** after 01. Prompts 03 and 04 need Git and the GitHub CLI.
 
 ## Prompt
 
@@ -37,9 +37,9 @@ Anything that failed or needs me, list separately.
 
 - A table of tools with versions and a check that passed for each.
 - Two Playwright screenshots, a working Claude in Chrome test, and Figma answering about a real frame.
-- A list of install commands, ready for the repo in 03.
+- A list of install commands, ready for the repo in 04.
 
 ## Notes for refining
 
 - Figma's Dev Mode server needs a paid seat with Dev Mode; the remote server works more widely. Let Claude check.
-- The `design` plugin (critique, accessibility, handoff, Figma) comes in prompt 07.
+- The `design` plugin (critique, accessibility, handoff, Figma) comes in prompt 08.

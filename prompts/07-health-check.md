@@ -1,9 +1,9 @@
-# 06 — Health check
+# 07 — Health check
 
 **Goal:** find what's slowing the computer down (memory hogs, apps whose memory keeps growing, startup clutter, full
 disk) and fix it, but only the fixes you approve.
 
-**When:** any time after 03; worth repeating monthly.
+**When:** any time after 04; worth repeating monthly.
 
 ## Prompt
 

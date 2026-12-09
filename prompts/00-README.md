@@ -29,7 +29,7 @@ says what you should have when it's done. If something goes wrong, tell Claude w
 
 ## Rasa, the Kindle
 
-Two prompts for taking over Rasa, a jailbroken Kindle, after 01-03 above:
+Two prompts for co-managing and developing for Rasa, a friend's jailbroken Kindle, after 01-03 above:
 
 | # | Prompt | What it does |
 |---|---|---|

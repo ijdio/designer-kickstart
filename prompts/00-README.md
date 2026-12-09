@@ -27,6 +27,15 @@ says what you should have when it's done. If something goes wrong, tell Claude w
 | 09 | [Get-repo skill](09-get-repo-skill.md) | "Get me that repo" / "find a library that does X": found, vetted, running, recorded |
 | 10 | [Claude Code for Cursor users](10-claude-code-tour.md) | A hands-on 20-minute tour in a throwaway repo |
 
+## Rasa, the Kindle
+
+Two prompts for taking over Rasa, a jailbroken Kindle, after 01-03 above:
+
+| # | Prompt | What it does |
+|---|---|---|
+| R1 | [Ask for SSH access](../rasa/01-ssh-access.md) | A key for this computer, and the message to send so it's added to the device |
+| R2 | [The device and how to build for it](../rasa/02-device-and-development.md) | Claude reads the repo, looks at the device, explains the rules and the development loop |
+
 ## How to talk to it
 
 - Say what you want, not how. "Make the hero feel calmer" works; Claude will ask if it needs more.

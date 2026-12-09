@@ -16,8 +16,8 @@ with a short guide in your own words and a first small change to try.
   called **Simple UI** gives KOReader its home screen and bottom bar.
 - **What we build** are KOReader plugins, written in Lua, kept in the `ijdio/rasa` repo under `koreader/plugins/`:
   the offline library and its search, a lights remote and an Apple TV remote, drawn with a shared look
-  (`kindlekit/`). Some of them talk to a server on the previous owner's home network. Away from that network
-  they stay quiet; the books already on Rasa stay.
+  (`kindlekit/`). Some of them talk to a server on Rasa's home network, where Rasa lives. That's also the only
+  place you can reach it over SSH from.
 - **Never let it update.** A Kindle software update would undo the jailbreak, so updates are blocked on purpose.
   Never choose "Update your Kindle" or "check for updates", and never undo the block.
 - **E-ink design is its own thing:** no colour, no animation, slow full-screen refreshes that can leave faint
@@ -27,7 +27,8 @@ with a short guide in your own words and a first small change to try.
 ## Prompt
 
 ```text
-I'm the new owner of Rasa, a jailbroken Kindle 11 that agents change over SSH (`ssh rasa`, set up already). Help me
+I co-manage and develop for Rasa, a friend's jailbroken Kindle 11 on their home network, which agents change over
+SSH (`ssh rasa`, set up already). Help me
 understand it and how to develop for it. Read first, look second, change nothing on the device in this session.
 
 1. Get the latest ijdio/rasa: if it's in my Dev folder, `git -C <Dev folder>/rasa pull`; if not, check
@@ -50,7 +51,7 @@ understand it and how to develop for it. Read first, look second, change nothing
      read-only and nearly full); KOReader rewrites its settings files when it quits, so settings are changed with
      KOReader stopped and from a snapshot; nothing is edited on the device itself, every change lives in the repo
      and is pushed; only one session changes the device at a time; no secrets on the device or in the repo.
-   - What depends on the previous owner's home network and won't work away from it, and what works anywhere.
+   - What talks to the server on Rasa's home network (and what that server does), and what runs on Rasa alone.
    - The development loop, step by step: edit a plugin in the repo, push it to the device, restart KOReader (the
      exact command in the repo), drive it with tools/tap.lua, take a screenshot and look. Where Lua runs (on the
      device; I don't need Lua installed). How to see logs and errors when a plugin fails.
@@ -77,7 +78,7 @@ KOReader or doing anything that changes what's on the screen.
 ## Notes for refining
 
 - The device's facts and history (jailbreak, how SSH starts at boot, what was changed and when) are in the rasa
-  repo's `docs/device.md`, a copy of the previous owner's private notes. If Claude keeps asking for something
+  repo's `docs/device.md`, a copy of Rasa's owner's private notes. If Claude keeps asking for something
   missing, add it to the rasa repo, not here: this repo is public.
-- Picta lives in its own repo. If the new owner shouldn't change shared plugins, say so in the rasa repo's
+- Picta lives in its own repo. If the co-maintainer shouldn't change shared plugins, say so in the rasa repo's
   CLAUDE.md.

@@ -30,8 +30,16 @@ no password. Set this computer up to ask for access.
          ServerAliveInterval 30
    To find the IP: in KOReader (the reading app on Rasa), open the top menu → the network (Wi-Fi) icon → Network
    info. Tell me where to tap, in plain words.
-3. Check I can see the private repo: run `gh repo view ijdio/rasa`. If it fails, tell me to accept the invitation
-   first and stop there.
+3. Get the Rasa repo onto this computer. It's private, so:
+   - Check GitHub CLI is signed in as me: `gh auth status`. If it isn't, run `gh auth login` (GitHub.com, HTTPS,
+     log in with a web browser) and walk me through the browser step.
+   - Check I can see it: `gh repo view ijdio/rasa`. "Could not resolve to a Repository" means I haven't accepted
+     the invitation yet: tell me to open github.com/ijdio/rasa/invitations, accept, and say when I have. Then
+     check again.
+   - Clone it into my Dev folder (the one my system repo lives beside; ask me if you can't tell):
+     `gh repo clone ijdio/rasa <Dev folder>/rasa`. If it's already there, `git -C <Dev folder>/rasa pull` instead.
+   - Show me where it is and its README's first lines, and tell me that docs/device.md in it is the device's own
+     guide.
 4. Write the message I'll send. It must contain exactly:
    - my public key, the whole single line of id_ed25519_rasa.pub (starts with "ssh-ed25519");
    - my GitHub username;
@@ -49,6 +57,7 @@ no password. Set this computer up to ask for access.
 ## You should end up with
 
 - `~/.ssh/id_ed25519_rasa` and its `.pub`, used for Rasa only, and a `Host rasa` entry in your SSH config.
+- The `ijdio/rasa` repo cloned into your Dev folder.
 - One message, sent, with your public key, GitHub username and Rasa's address.
 - An open pull request adding your key to `device/authorized_keys`.
 - After the reply: `ssh rasa true` returns with no error.

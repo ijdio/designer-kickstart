@@ -30,7 +30,11 @@ with a short guide in your own words and a first small change to try.
 I'm the new owner of Rasa, a jailbroken Kindle 11 that agents change over SSH (`ssh rasa`, set up already). Help me
 understand it and how to develop for it. Read first, look second, change nothing on the device in this session.
 
-1. Clone ijdio/rasa into my Dev folder (or pull it if it's there). Read its CLAUDE.md and README, everything in
+1. Get the latest ijdio/rasa: if it's in my Dev folder, `git -C <Dev folder>/rasa pull`; if not, check
+   `gh auth status` (sign me in with `gh auth login` if needed), then `gh repo clone ijdio/rasa <Dev folder>/rasa`.
+   If GitHub says the repo doesn't exist, I haven't accepted the invitation yet: send me to
+   github.com/ijdio/rasa/invitations and wait.
+   Then read its CLAUDE.md, README and docs/device.md (the device's own guide) first, then everything else in
    docs/ (skim docs/simpleui-research/ from its synthesis), library/README.md, and the plugins in koreader/plugins/
    (main.lua of each, and kindlekit/). The CLAUDE.md rules apply to everything you do on Rasa: follow them.
 2. Look at the device, read-only:
@@ -72,8 +76,8 @@ KOReader or doing anything that changes what's on the screen.
 
 ## Notes for refining
 
-- The device's full history and facts (jailbreak steps, how SSH starts at boot, what was changed and when) are in
-  a private notes repo the new owner can't read. The rasa repo's CLAUDE.md and `docs/` are written to be enough.
-  If Claude keeps asking for something missing, add it to the rasa repo, not here: this repo is public.
+- The device's facts and history (jailbreak, how SSH starts at boot, what was changed and when) are in the rasa
+  repo's `docs/device.md`, a copy of the previous owner's private notes. If Claude keeps asking for something
+  missing, add it to the rasa repo, not here: this repo is public.
 - Picta lives in its own repo. If the new owner shouldn't change shared plugins, say so in the rasa repo's
   CLAUDE.md.

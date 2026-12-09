@@ -24,22 +24,26 @@ write the message that asks for access. Don't change anything on the device in t
    - Clone it into my Dev folder (the one my system repo lives beside; ask me if you can't tell):
      `gh repo clone ijdio/rasa <Dev folder>/rasa`. If it's already there, `git -C <Dev folder>/rasa pull` instead.
    - Show me where it is, and tell me that docs/device.md in it is the device's own guide.
-2. Make an SSH key just for Rasa: ed25519, at ~/.ssh/id_ed25519_rasa (on Windows, %USERPROFILE%\.ssh), with the
-   comment "<my first name in lowercase>-<this computer's short name>-to-rasa". Never reuse an existing key, and
-   never copy a key from another machine. Ask me whether I want a passphrase; if I do, store it in the OS keychain
-   (macOS: UseKeychain and AddKeysToAgent in the ssh config) so I'm not asked every time.
-   My Claude settings may deny reading files in ~/.ssh. The only file anyone ever needs is the .pub one; if you
-   can't read it, give me the one command to print it and I'll paste the output.
-3. Add a "Host rasa" entry to ~/.ssh/config, keeping what's already there. Copy it from the client entry in the
-   "SSH" section of docs/device.md (Rasa has a fixed address on its home network), with my own key as the
-   IdentityFile.
-4. Write the message I'll send to Rasa's owner, in one code block I can copy, containing exactly:
+2. My Claude settings deny you reading or editing anything in ~/.ssh, on purpose (set up in prompt 01 of the main
+   series). Don't work around that: no other tool, no copying files out. Instead, prepare commands I paste into
+   Terminal myself (PowerShell on Windows), one step per code block, and say what each does in one line:
+   a. Make a key just for Rasa: ed25519, at ~/.ssh/id_ed25519_rasa (on Windows, %USERPROFILE%\.ssh), comment
+      "<my first name in lowercase>-<this computer's short name>-to-rasa". Ask me first whether I want a
+      passphrase; if I do, the config below stores it in the OS keychain (macOS: UseKeychain and AddKeysToAgent)
+      so I'm not asked every time. Never reuse an existing key or copy one from another machine.
+   b. Add a "Host rasa" entry to ~/.ssh/config, appended so nothing already there changes. Take it from the client
+      entry in the "SSH" section of docs/device.md in the repo (Rasa has a fixed address on its home network),
+      with my own key as the IdentityFile. If a "Host rasa" entry already exists, tell me instead of adding one.
+   c. Print the public key (only the .pub file) so I can paste it back to you.
+   Wait for me to paste the output of c. Check it is one line starting with "ssh-ed25519" and ending with the
+   comment; if it looks like anything else, stop and tell me not to share it.
+3. Write the message I'll send to Rasa's owner, in one code block I can copy, containing exactly:
    - my public key, the whole single line of id_ed25519_rasa.pub (starts with "ssh-ed25519");
    - my GitHub username;
    - the name of this computer, so the key can be labelled and removed later if I replace it.
    Say clearly that the private key (the file without .pub) never leaves this computer and must never be sent,
    pasted or committed anywhere. The owner adds the key to the device and to the repo themselves.
-5. When I come back and say "access is set up", test it: `ssh rasa true`, then `ssh rasa uname -a`.
+4. When I come back and say "access is set up", test it: `ssh rasa true`, then `ssh rasa uname -a`.
    - Rasa is only reachable from its home network. If I'm not on that Wi-Fi, a timeout is expected: tell me so,
      and don't try to work around it.
    - On that network, a timeout means Rasa is asleep or its Wi-Fi is off: ask me to wake it and try once more,
